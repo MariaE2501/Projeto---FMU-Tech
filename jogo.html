@@ -16,9 +16,25 @@
 </head>
 <body>
 
+     <!-- BOTÃO DE MUDAR DIA E NOITE -->
+    <button id="botao-tema" onclick="alternarTema()">
+        🌙 Modo noite
+    </button>
+
     <div class="titulo-container">
-    <h1>Nome</h1>
-    <input type="text" id="nomeBichinho" placeholder="Digite o nome do bichinho">
+     <h1 id="nomeExibido">Meu Bichinho</h1>
+
+    <div class="editar-nome">
+        <input
+            type="text"
+            id="nomeBichinho"
+            placeholder="Digite o nome do bichinho"
+        >
+
+        <button type="button" id="botaoNome" onclick="editarNome()">
+             Salvar nome
+        </button>
+    </div>
 </div>
 
     <div class="bichinho">
