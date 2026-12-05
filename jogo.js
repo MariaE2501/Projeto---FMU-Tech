@@ -22,3 +22,51 @@ function piscar() { // função piscar() que vai ser chamada a cada 3 segundos
 }
 // Pisca a cada 3 segundos
 setInterval(piscar, 3000);
+
+
+// FUNÇÃO PARA ALTERNAR ENTRE DIA E NOITE
+
+function alternarTema() {
+
+    // Adiciona ou remove a classe noite
+    document.body.classList.toggle("noite");
+
+    // Identifica o botão
+    const botao = document.getElementById("botao-tema");
+
+    // Verifica qual tema está ativo
+    if (document.body.classList.contains("noite")) {
+
+        botao.innerHTML = "☀️ Modo dia";
+
+    } else {
+
+        botao.innerHTML = "🌙 Modo noite";
+
+    }
+
+}
+
+
+// FUNÇÃO PARA ALTERAR O NOME DO BICHINHO
+
+function editarNome() {
+
+    const campoNome = document.getElementById("nomeBichinho");
+    const nomeExibido = document.getElementById("nomeExibido");
+
+    const novoNome = campoNome.value.trim();
+
+    if (novoNome !== "") {
+
+        nomeExibido.textContent = novoNome;
+
+        campoNome.value = "";
+
+    } else {
+
+        alert("Digite um nome para seu bichinho!");
+
+    }
+
+}
