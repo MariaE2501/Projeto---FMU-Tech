@@ -97,4 +97,79 @@ body {
     background-position: center;
     background-repeat: no-repeat;
 }
+
+/* BOTÃO DE MUDAR DIA E NOITE */
+
+#botao-tema {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+
+    padding: 10px 18px;
+    border: none;
+    border-radius: 25px;
+
+    background: #ffffff;
+    color: #555;
+
+    font-family: 'DynaPuff', sans-serif;
+    font-size: 13px;
+
+    cursor: pointer;
+
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+
+    z-index: 1000;
+}
+
+
+/* MODO NOITE */
+
+body.noite {
+    background-image: url("bichinho/fundo2.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: scroll;
+}
+
+/* Botão no modo noite */
+
+body.noite #botao-tema {
+    background: #293b60;
+    color: white;
+}
 /*//////////////////////////////////////////////////////////////////////////////////////////*/
+
+
+/* ÁREA DE EDIÇÃO DO NOME */
+
+.editar-nome {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+#nomeExibido {
+    font-family: 'Coiny', cursive;
+    color: #a64d7a;
+}
+
+#nomeBichinho {
+    padding: 10px;
+    border: 2px solid #e8a8c8;
+    border-radius: 15px;
+    font-family: 'DynaPuff', sans-serif;
+}
+
+#botaoNome {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 15px;
+    background: #a64d7a;
+    color: white;
+    font-family: 'DynaPuff', sans-serif;
+    cursor: pointer;
+}
